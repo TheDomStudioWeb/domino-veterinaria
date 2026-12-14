@@ -1,4 +1,4 @@
-const CACHE_NAME = 'domino-veterinaria-v5'; // único por app: las tres apps comparten el mismo dominio
+const CACHE_NAME = 'domino-veterinaria-v6'; // único por app: las tres apps comparten el mismo dominio
 const urlsToCache = [
     './',
     'index.html',
