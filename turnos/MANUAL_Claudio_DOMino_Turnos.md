@@ -70,3 +70,7 @@ Estados del turno: Por confirmar → Confirmado → En sala («Llegó») → Ate
 - Muestra en el teléfono: el próximo turno, cuántos turnos hay hoy, cuántas solicitudes están por confirmar, los turnos de hoy y las novedades de las últimas 48 horas (solicitudes nuevas y turnos confirmados).
 - Se ve de dos maneras: dentro del launcher (leyendo el servicio con la clave del widget) o abriendo la página `widget.html` y agregándola a la pantalla de inicio. Se actualiza sola cada minuto.
 - La clave se genera ejecutando `prepararWidget` en Apps Script. Si se filtra, se borra y se genera otra. El widget no muestra teléfonos ni correos.
+
+## Ingreso con foto (26/12/2026)
+- El ingreso de la agenda muestra la misma foto que el del Hub: arriba en el celular y a la izquierda en la computadora. Se entra igual que antes, y «‹ Inicio» sigue llevando al Hub.
+- La foto es `imagenes/ingreso.webp`: si se cambia, cambia en los dos ingresos.
