@@ -446,6 +446,7 @@ function huellaClave_(sal, clave) {
 }
 function hashClave_(clave) { const sal = Utilities.getUuid().replace(/-/g, ''); return 'h1$' + sal + '$' + huellaClave_(sal, clave); }
 function claveCorrecta_(guardada, ingresada) {
+  if (!String(guardada || '').trim() || !String(ingresada || '').trim()) return false; // sin clave cargada no se entra
   if (esHashClave_(guardada)) { const x = String(guardada).split('$'); return iguales_(x[2], huellaClave_(x[1], ingresada)); }
   return iguales_(guardada, ingresada);
 }
